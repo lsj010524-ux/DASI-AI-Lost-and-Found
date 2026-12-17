@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: dasi-campus-lost-found
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: DASI_SECRET_KEY
+        generateValue: true
+      - key: DASI_SEED
+        value: "1"
+      - key: DASI_AI_MODE
+        value: local
